@@ -1,11 +1,11 @@
 [project]
-name = "owl-mcp"
+name = "iflow-mcp_scimcp_owl-mcp"
 description = "A MCP server for OWL ontology operations"
 readme = "README.md"
 authors = [
     {name = "OWL Server Team"}
 ]
-requires-python = "<=3.13,>=3.10"
+requires-python = ">=3.10"
 dynamic = ["version"]
 
 dependencies = [
